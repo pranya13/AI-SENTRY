@@ -1,0 +1,12 @@
+# AI Sentinel Configuration
+# Settings for attack simulation, anomaly detection thresholds, and data paths
+
+attacks:
+  poisoning_percent: 0.1    # Fraction of training data to poison
+  evasion_eps: 0.1          # Epsilon for Fast Gradient Method evasion attack
+
+thresholds:
+  z_score: 3.0              # Z-score threshold for anomaly detection
+
+paths:
+  data: 'data/raw/creditcard.csv'   # Path to the raw fraud dataset (download separately)

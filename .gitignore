@@ -1,0 +1,47 @@
+﻿# 🔐 Python cache
+__pycache__/
+*.py[codz]
+
+# ⚙️ Build files
+build/
+dist/
+*.egg-info/
+
+# 🐍 Virtual environments
+.venv/
+env/
+venv/
+
+# 🤖 Models (ignore heavy models)
+*.pkl
+*.joblib
+*.h5
+*.pth
+*.npy
+*.bin
+models/
+
+# 📊 Data handling (refined)
+data/raw/
+data/processed/
+
+# ✅ Allow specific important files
+!data/processed/attacked_combined_logs.csv
+!data/processed/fraud_predictions_full.csv
+
+# 🚫 DO NOT ignore all CSVs globally (removed *.csv)
+
+# 📓 Jupyter
+.ipynb_checkpoints/
+
+# 💻 IDE
+.vscode/
+
+# 🖥️ OS
+.DS_Store
+Thumbs.db
+
+# 📝 Logs & temp
+*.log
+*.tmp
+*.temp
